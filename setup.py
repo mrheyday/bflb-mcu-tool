@@ -78,7 +78,7 @@ setup(
     ],
     install_requires=[
         'ecdsa>=0.15',
-        'pycryptodome==3.9.8',
+        'pycryptodome==3.19.1',
         'bflb-crypto-plus==1.0',
         'pycklink>=0.0.7',
         'pyserial==3.5',
